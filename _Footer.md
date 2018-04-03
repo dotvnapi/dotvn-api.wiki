@@ -1,0 +1,1 @@
+Copyright 2000 - 2017 by DOT VN INC., All rights reserved
