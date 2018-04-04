@@ -1,2 +1,12 @@
 Hướng dẫn sử dụng hệ thống quản trị tên miền DOT VN
 1. [Đăng nhập hệ thống quản trị](https://github.com/dotvnapi/dotvn-api/wiki/1.-%C4%90%C4%83ng-nh%E1%BA%ADp-h%E1%BB%87-th%E1%BB%91ng-qu%E1%BA%A3n-tr%E1%BB%8B)
+2. [Quên mật khẩu](https://github.com/dotvnapi/dotvn-api/wiki/2.-Qu%C3%AAn-m%E1%BA%ADt-kh%E1%BA%A9u)
+3. [Đổi mật khẩu hết hạn](https://github.com/dotvnapi/dotvn-api/wiki/3.-%C4%90%E1%BB%95i-m%E1%BA%ADt-kh%E1%BA%A9u-h%E1%BA%BFt-h%E1%BA%A1n)
+4. [Đăng ký tên miền](https://github.com/dotvnapi/dotvn-api/wiki/4.-%C4%90%C4%83ng-k%C3%BD-t%C3%AAn-mi%E1%BB%81n)
+5. [Duy trì tên miền](https://github.com/dotvnapi/dotvn-api/wiki/5.Duy-tr%C3%AC-t%C3%AAn-mi%E1%BB%81n)
+6. [Cập nhật nameserver](https://github.com/dotvnapi/dotvn-api/wiki/6.-C%E1%BA%ADp-nh%E1%BA%ADt-nameserver)
+7. [Cập nhật bản ghi](https://github.com/dotvnapi/dotvn-api/wiki/7.-C%E1%BA%ADp-nh%E1%BA%ADt-b%E1%BA%A3n-ghi)
+8. [Đổi mật khẩu tên miền](https://github.com/dotvnapi/dotvn-api/wiki/8.-%C4%90%E1%BB%95i-m%E1%BA%ADt-kh%E1%BA%A9u-cho-t%C3%AAn-mi%E1%BB%81n)
+9. [Chuyển tài khoản quản trị tên miền](https://github.com/dotvnapi/dotvn-api/wiki/9.-Chuy%E1%BB%83n-t%C3%A0i-kho%E1%BA%A3n-qu%E1%BA%A3n-tr%E1%BB%8B-t%C3%AAn-mi%E1%BB%81n)
+10. [Cập nhật thông tin contact](https://github.com/dotvnapi/dotvn-api/wiki/10.-C%E1%BA%ADp-nh%E1%BA%ADt-th%C3%B4ng-tin-contact)
+11. [Xem vết tên miền](https://github.com/dotvnapi/dotvn-api/wiki/11.-Xem-v%E1%BA%BFt-t%C3%AAn-mi%E1%BB%81n)
